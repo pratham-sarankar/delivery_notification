@@ -1,0 +1,26 @@
+name: delivery_notification_linux
+description: Linux implementation of the delivery_notification plugin
+version: 0.1.0+1
+publish_to: none
+
+environment:
+  sdk: ^3.9.0
+
+flutter:
+  plugin:
+    implements: delivery_notification
+    platforms:
+      linux:
+        pluginClass: DeliveryNotificationPlugin
+        dartPluginClass: DeliveryNotificationLinux
+
+dependencies:
+  flutter:
+    sdk: flutter
+  delivery_notification_platform_interface:
+    path: ../delivery_notification_platform_interface
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  very_good_analysis: ^10.0.0

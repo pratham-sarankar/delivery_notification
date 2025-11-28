@@ -1,0 +1,43 @@
+version: 2
+enable-beta-ecosystems: true
+updates:
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "daily"
+  - package-ecosystem: "pub"
+    directory: "/delivery_notification"
+    schedule:
+      interval: "daily"
+  - package-ecosystem: "pub"
+    directory: "/delivery_notification/example"
+    schedule:
+      interval: "daily"
+  - package-ecosystem: "pub"
+    directory: "/delivery_notification_platform_interface"
+    schedule:
+      interval: "daily"
+  - package-ecosystem: "pub"
+    directory: "/delivery_notification_android"
+    schedule:
+      interval: "daily"
+  - package-ecosystem: "pub"
+    directory: "/delivery_notification_ios"
+    schedule:
+      interval: "daily"
+  - package-ecosystem: "pub"
+    directory: "/delivery_notification_linux"
+    schedule:
+      interval: "daily"
+  - package-ecosystem: "pub"
+    directory: "/delivery_notification_macos"
+    schedule:
+      interval: "daily"
+  - package-ecosystem: "pub"
+    directory: "/delivery_notification_web"
+    schedule:
+      interval: "daily"
+  - package-ecosystem: "pub"
+    directory: "/delivery_notification_windows"
+    schedule:
+      interval: "daily"

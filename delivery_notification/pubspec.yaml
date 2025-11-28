@@ -1,0 +1,48 @@
+name: delivery_notification
+description: A Very Good Project created by Very Good CLI.
+version: 0.1.0+1
+publish_to: none
+
+environment:
+  sdk: ^3.9.0
+
+flutter:
+  plugin:
+    platforms:
+      android:
+        default_package: delivery_notification_android
+      ios:
+        default_package: delivery_notification_ios
+      linux:
+        default_package: delivery_notification_linux
+      macos:
+        default_package: delivery_notification_macos
+      web:
+        default_package: delivery_notification_web
+      windows:
+        default_package: delivery_notification_windows
+
+dependencies:
+  flutter:
+    sdk: flutter
+  delivery_notification_android:
+    path: ../delivery_notification_android
+  delivery_notification_ios:
+    path: ../delivery_notification_ios
+  delivery_notification_linux:
+    path: ../delivery_notification_linux
+  delivery_notification_macos:
+    path: ../delivery_notification_macos
+  delivery_notification_platform_interface:
+    path: ../delivery_notification_platform_interface
+  delivery_notification_web:
+    path: ../delivery_notification_web
+  delivery_notification_windows:
+    path: ../delivery_notification_windows
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  mocktail: ^1.0.4
+  plugin_platform_interface: ^2.1.8
+  very_good_analysis: ^10.0.0
